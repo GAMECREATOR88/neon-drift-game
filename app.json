@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "Neon Drift",
+    "slug": "neon-drift",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "CADisableMinimumFrameDurationOnPhone": true
+      }
+    },
+    "android": {
+      "edgeToEdgeEnabled": true
+    }
+  }
+}
